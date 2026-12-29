@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — LedgerLine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Ledger<span>Line</span></a>
+    <nav class="nav" id="siteNav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="features.html">Features</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="pricing.html">Pricing</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-ghost btn-sm btn-keep" href="login.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="signup.html">Start free demo</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h1>About LedgerLine</h1>
+        <p>LedgerLine is a demonstration of a complete accounting and invoicing system:
+           documents on the surface, a double-entry ledger underneath.</p></div>
+      <div class="card-grid">
+        <div class="card"><h3>What it is</h3><p>A front-end demo built with plain HTML, CSS and
+          JavaScript. It runs by opening the file — no server, no build step, no framework.</p></div>
+        <div class="card"><h3>Where the data lives</h3><p>In this demo, every record is saved in your
+          own browser's localStorage. Nothing is sent anywhere, and clearing the browser data
+          clears the books.</p></div>
+        <div class="card"><h3>What is real</h3><p>The accounting rules are real: balanced journals,
+          a trial balance that must add up, protected money records that are cancelled or
+          reversed rather than deleted, and an audit log that cannot be edited.</p></div>
+        <div class="card"><h3>What is demo</h3><p>The login accepts any name and any password and
+          stores only a display name and role. The sample company, Chenab Textiles (Pvt) Ltd,
+          and all of its figures are invented for practice.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head"><h2>The next step</h2>
+        <p>The same screens can run against Python and PostgreSQL with real logins, many users
+          and a live server. The upgrade path page explains exactly what changes.</p></div>
+      <a class="btn btn-primary" href="upgrade.html">Read the upgrade path</a>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Ledger<span>Line</span></a>
+    <nav class="foot-nav" aria-label="Footer navigation">
+      <a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="login.html">Sign in</a>
+    </nav>
+    <p class="foot-note">© <span id="year"></span> LedgerLine demo. Sample data only, saved in your browser.</p>
+  </div>
+</footer>
+<script src="js/seed.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
